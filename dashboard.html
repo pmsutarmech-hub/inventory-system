@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - Inventory System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <h2>Inventory</h2>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="product.html">Product</a>
+        <a href="#">Supplier</a>
+        <a href="#">Customer</a>
+        <a href="#">Purchase</a>
+        <a href="#">Invoice</a>
+        <a href="#">Reports</a>
+        <a href="login.html">Logout</a>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+        
+        <div class="header">
+            <span class="menu-btn" onclick="toggleMenu()">☰</span>
+            <h2>Dashboard</h2>
+        </div>
+
+        <div class="card">
+            <h3>Welcome to Inventory & Billing System</h3>
+            <p>Manage Products, Purchase, Sales and Reports easily.</p>
+        </div>
+
+        <div class="card">
+            <h3>Quick Stats (Demo)</h3>
+            <div class="form-grid">
+                <input type="text" value="Total Products: 10" readonly>
+                <input type="text" value="Total Stock: 250" readonly>
+                <input type="text" value="Total Suppliers: 5" readonly>
+                <input type="text" value="Total Customers: 12" readonly>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

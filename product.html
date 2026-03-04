@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Master</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <h2>Inventory</h2>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="product.html">Product</a>
+        <a href="#">Supplier</a>
+        <a href="#">Customer</a>
+        <a href="#">Purchase</a>
+        <a href="#">Invoice</a>
+        <a href="#">Reports</a>
+        <a href="login.html">Logout</a>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <div class="header">
+            <span class="menu-btn" onclick="toggleMenu()">☰</span>
+            <h2>Product Master</h2>
+        </div>
+
+        <div class="card">
+            <h3>Add New Product</h3>
+
+            <div class="form-grid">
+                <input type="text" placeholder="Product Name">
+                <input type="text" placeholder="Description">
+                <input type="number" placeholder="Buying Price">
+                <input type="number" placeholder="MRP">
+                <input type="number" placeholder="Tax Percentage">
+            </div>
+
+            <br>
+            <button>Save Product</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
